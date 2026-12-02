@@ -1,0 +1,8 @@
+# Used by app.py (Streamlit Community Cloud installs these automatically)
+streamlit>=1.35
+streamlit-image-coordinates>=0.1.9
+pillow>=10.0
+numpy
+pandas
+# Only needed locally for make_test_plots.py (not needed on Streamlit Cloud):
+# matplotlib

@@ -1,0 +1,8 @@
+# Streamlit theme: red / dark red / pitch black
+[theme]
+base = "dark"
+primaryColor = "#e10600"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#140404"
+textColor = "#f5f5f5"
+font = "sans serif"
